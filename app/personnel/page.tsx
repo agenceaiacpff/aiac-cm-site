@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { JULIENNE_PHOTO } from "./julienne-photo";
 import { GUETCHOU_PHOTO } from "./guetchou-photo";
+import { LYDIE_PHOTO } from "./lydie-photo";
 
 export const metadata = {
   title: "Vérification du personnel AIAC",
@@ -20,10 +21,11 @@ const staff = [
   {
     matricule: "19MB05",
     nom: "TCHOUANDEM ARMELLE LYDIE",
-    fonction: "CRM/DT",
+    fonction: "Conseillère Responsable des Missions / Directrice Technique (CRM/DT)",
     affectation: "Direction générale AIAC",
     expiration: "30 novembre 2029",
     statut: "ACTIF",
+    photo: LYDIE_PHOTO,
   },
   {
     matricule: "19MB01",
