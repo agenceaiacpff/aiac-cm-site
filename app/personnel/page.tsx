@@ -18,6 +18,14 @@ const staff = [
     photo: JULIENNE_PHOTO,
   },
   {
+    matricule: "19MB05",
+    nom: "TCHOUANDEM ARMELLE LYDIE",
+    fonction: "CRM/DT",
+    affectation: "Direction générale AIAC",
+    expiration: "30 novembre 2029",
+    statut: "ACTIF",
+  },
+  {
     matricule: "19MB01",
     nom: "GUETCHOU YOTCHOU FRANCK CACHAREL",
     fonction: "Président du Conseil d’Administration (PCA)",
