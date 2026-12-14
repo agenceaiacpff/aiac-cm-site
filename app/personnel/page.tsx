@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { JULIENNE_PHOTO } from "./julienne-photo";
+import { GUETCHOU_PHOTO } from "./guetchou-photo";
 
 export const metadata = {
   title: "Vérification du personnel AIAC",
@@ -14,6 +15,16 @@ const staff = [
     affectation: "Antenne AIAC – Maroua",
     expiration: "11 mai 2028",
     statut: "ACTIF",
+    photo: JULIENNE_PHOTO,
+  },
+  {
+    matricule: "19MB01",
+    nom: "GUETCHOU YOTCHOU FRANCK CACHAREL",
+    fonction: "Président du Conseil d’Administration (PCA)",
+    affectation: "Siège AIAC",
+    expiration: "30 novembre 2029",
+    statut: "ACTIF",
+    photo: GUETCHOU_PHOTO,
   },
 ];
 
@@ -60,7 +71,7 @@ export default function PersonnelPage() {
               <article key={p.matricule} style={{background:"#fff",border:"1px solid #dbe3ee",borderRadius:18,overflow:"hidden",boxShadow:"0 10px 30px rgba(25,45,70,.08)"}}>
                 <div style={{height:78,background:"linear-gradient(120deg,#0c3d78,#145da0)"}} />
                 <div style={{padding:"22px"}}>
-                  <img src={JULIENNE_PHOTO} alt="MUNPEN MAPON JULIENNE" style={{width:74,height:74,borderRadius:"50%",objectFit:"cover",objectPosition:"center 35%",marginTop:-58,border:"5px solid #fff",boxShadow:"0 4px 14px rgba(0,0,0,.16)"}}/>
+                  <img src={p.photo} alt={p.nom} style={{width:74,height:74,borderRadius:"50%",objectFit:"cover",objectPosition:"center 35%",marginTop:-58,border:"5px solid #fff",boxShadow:"0 4px 14px rgba(0,0,0,.16)"}}/>
                   <h3 style={{margin:"12px 0 5px",fontSize:19}}>{p.nom}</h3>
                   <div style={{color:"#0c3d78",fontWeight:700,fontSize:14}}>{p.fonction}</div>
                   <div style={{color:"#67758c",fontSize:13,marginTop:8}}>Matricule : {p.matricule}<br/>{p.affectation}</div>
