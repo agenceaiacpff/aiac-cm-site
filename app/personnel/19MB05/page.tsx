@@ -9,7 +9,7 @@ export default function CRM19MB05Page() {
   const infos = [
     ["Nom et prénoms","TCHOUANDEM ARMELLE LYDIE"],
     ["Matricule","19MB05"],
-    ["Fonction","CRM/DT"],
+    ["Fonction","Conseillère en Ressources Humaines / Directrice Technique (CRM/DT)"],
     ["Affectation","Direction générale AIAC"],
     ["Téléphone professionnel","+237 651 634 740 / +237 695 846 464"],
     ["Email professionnel","lydie@aiac-cm.org"],
@@ -42,7 +42,7 @@ export default function CRM19MB05Page() {
               <div style={{width:185,height:220,margin:"0 auto",borderRadius:18,border:"1px solid #dbe3ee",background:"linear-gradient(180deg,#edf3fa,#dbe6f3)",display:"grid",placeItems:"center",fontSize:46,fontWeight:900,color:"#0c3d78"}}>AL</div>
               <div style={{display:"inline-flex",alignItems:"center",gap:8,margin:"15px auto 8px",background:"#eaf8f0",color:"#0e7540",padding:"9px 13px",borderRadius:999,fontWeight:900,fontSize:13}}>● STATUT : ACTIF</div>
               <h2 style={{fontSize:21,margin:"10px 0 4px",color:"#0b376d"}}>TCHOUANDEM ARMELLE LYDIE</h2>
-              <div style={{color:"#0c3d78",fontWeight:700,fontSize:15}}>CRM/DT</div>
+              <div style={{color:"#0c3d78",fontWeight:700,fontSize:15}}>Conseillère en Ressources Humaines / Directrice Technique (CRM/DT)</div>
               <div style={{marginTop:14,padding:"10px 12px",background:"#f4f8fc",borderRadius:10,fontSize:13,color:"#53657c"}}>Matricule professionnel : <strong style={{color:"#172033"}}>19MB05</strong></div>
             </aside>
             <section style={{background:"#fff",border:"1px solid #dbe3ee",borderRadius:22,overflow:"hidden",boxShadow:"0 18px 48px rgba(27,47,75,.12)"}}>
