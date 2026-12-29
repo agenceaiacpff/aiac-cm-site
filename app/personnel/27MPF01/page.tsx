@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ZEH_PHOTO } from "../zeh-photo";
 
 export const metadata = {
   title: "27MPF01 — ZEH ANGON DIDIÉ MARTIN | AIAC",
@@ -39,7 +40,7 @@ export default function PointFocalPage() {
           <div style={{fontSize:13,color:"#67758c",marginBottom:18}}><Link href="/personnel">Personnel AIAC</Link> › 27MPF01 › Vérification</div>
           <div style={{display:"grid",gridTemplateColumns:"minmax(260px,330px) minmax(0,1fr)",gap:26,alignItems:"start"}}>
             <aside style={{background:"#fff",border:"1px solid #dbe3ee",borderRadius:22,padding:24,textAlign:"center",boxShadow:"0 18px 48px rgba(27,47,75,.12)"}}>
-              <div style={{fontSize:40,color:"#0c3d78",padding:30}}>ZM</div>
+              <img src={ZEH_PHOTO} alt="ZEH ANGON DIDIÉ MARTIN" style={{width:185,height:220,margin:"0 auto",borderRadius:18,border:"1px solid #dbe3ee",objectFit:"cover",objectPosition:"center 35%",display:"block"}}/>
               <div style={{display:"inline-flex",alignItems:"center",gap:8,margin:"15px auto 8px",background:"#eaf8f0",color:"#0e7540",padding:"9px 13px",borderRadius:999,fontWeight:900,fontSize:13}}>● STATUT : ACTIF</div>
               <h2 style={{fontSize:21,margin:"10px 0 4px",color:"#0b376d"}}>ZEH ANGON DIDIÉ MARTIN</h2>
               <div style={{color:"#0c3d78",fontWeight:700,fontSize:15}}>Point focal AIAC – Région du Sud</div>
