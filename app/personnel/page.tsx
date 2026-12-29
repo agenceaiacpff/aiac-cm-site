@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ZEH_PHOTO } from "./zeh-photo";
 import { JULIENNE_PHOTO } from "./julienne-photo";
 import { GUETCHOU_PHOTO } from "./guetchou-photo";
 import { LYDIE_PHOTO } from "./lydie-photo";
@@ -9,6 +10,7 @@ export const metadata = {
 };
 
 const staff = [
+  { matricule: "27MPF01", nom: "ZEH ANGON DIDIÉ MARTIN", fonction: "Point focal AIAC – Région du Sud", affectation: "Ebolowa", expiration: "13 décembre 2029", statut: "ACTIF", photo: ZEH_PHOTO },
   {
     matricule: "MB013",
     nom: "MUNPEN MAPON JULIENNE",
